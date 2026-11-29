@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-11-29T05:40:06.273505+07:00",
+  "last_updated": "2026-11-29T20:53:20.609716+07:00",
   "total_categories": 5,
   "categories": {
     "gambling": {
       "name": "Gambling",
       "description": "Gambling and betting domains blocklist",
-      "total_domains": 2201030,
+      "total_domains": 2204258,
       "sources": 6,
       "successful_sources": 6,
-      "last_updated": "2026-11-29T05:38:25.972267+07:00",
+      "last_updated": "2026-11-29T20:51:39.747444+07:00",
       "output_file": "gambling.txt"
     },
     "suspicious": {
       "name": "Suspicious",
       "description": "Suspicious or potentially unwanted domains (phishing, scam, questionable reputation)",
-      "total_domains": 320315,
+      "total_domains": 320223,
       "sources": 7,
       "successful_sources": 7,
-      "last_updated": "2026-11-29T05:38:40.052549+07:00",
+      "last_updated": "2026-11-29T20:51:52.133656+07:00",
       "output_file": "suspicious.txt"
     },
     "malicious": {
@@ -26,30 +26,30 @@
       "total_domains": 2110438,
       "sources": 6,
       "successful_sources": 3,
-      "last_updated": "2026-11-29T05:39:10.744643+07:00",
+      "last_updated": "2026-11-29T20:52:26.283804+07:00",
       "output_file": "malicious.txt"
     },
     "adult": {
       "name": "Adult",
       "description": "Adult and pornographic content domains",
-      "total_domains": 961973,
+      "total_domains": 961347,
       "sources": 4,
       "successful_sources": 4,
-      "last_updated": "2026-11-29T05:39:40.648503+07:00",
+      "last_updated": "2026-11-29T20:52:58.586744+07:00",
       "output_file": "adult.txt"
     },
     "ads": {
       "name": "Ads",
       "description": "Advertising and tracking domains blocklist",
-      "total_domains": 277253,
+      "total_domains": 277576,
       "sources": 13,
       "successful_sources": 13,
-      "last_updated": "2026-11-29T05:40:06.220358+07:00",
+      "last_updated": "2026-11-29T20:53:20.562494+07:00",
       "output_file": "ads.txt"
     }
   },
   "summary": {
-    "total_domains": 5871009,
+    "total_domains": 5873842,
     "total_sources": 36,
     "successful_sources": 33
   }
