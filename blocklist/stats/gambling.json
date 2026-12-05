@@ -2,23 +2,23 @@
   "category": "gambling",
   "name": "Gambling",
   "description": "Gambling and betting domains blocklist",
-  "last_updated": "2026-12-05T20:53:49.976883+07:00",
+  "last_updated": "2026-12-06T05:53:03.399543+07:00",
   "output_file": "gambling.txt",
   "total_sources": 6,
   "successful_sources": 6,
   "sources": {
     "hagezi_gambling": {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/gambling-onlydomains.txt",
-      "total_raw": 696233,
-      "last_updated": "2026-12-05T20:53:19.854730+07:00",
+      "total_raw": 696430,
+      "last_updated": "2026-12-06T05:52:32.732075+07:00",
       "status": "success",
-      "total_normalized": 688561,
+      "total_normalized": 688758,
       "priority_count": 0
     },
     "blocklistproject_gambling": {
       "url": "https://blocklistproject.github.io/Lists/gambling.txt",
       "total_raw": 342627,
-      "last_updated": "2026-12-05T20:53:20.098775+07:00",
+      "last_updated": "2026-12-06T05:52:33.923908+07:00",
       "status": "success",
       "total_normalized": 337225,
       "priority_count": 0
@@ -26,7 +26,7 @@
     "majki_polish_gambling": {
       "url": "https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/gambling-hosts.txt",
       "total_raw": 2694,
-      "last_updated": "2026-12-05T20:53:20.387454+07:00",
+      "last_updated": "2026-12-06T05:52:34.291029+07:00",
       "status": "success",
       "total_normalized": 1270,
       "priority_count": 0
@@ -34,7 +34,7 @@
     "shadowwhisperer_gambling": {
       "url": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/RAW/Gambling",
       "total_raw": 9706,
-      "last_updated": "2026-12-05T20:53:20.494156+07:00",
+      "last_updated": "2026-12-06T05:52:34.420131+07:00",
       "status": "success",
       "total_normalized": 9411,
       "priority_count": 0
@@ -42,7 +42,7 @@
     "stevenblack_gambling_only": {
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/refs/heads/master/alternates/gambling-only/hosts",
       "total_raw": 6783,
-      "last_updated": "2026-12-05T20:53:20.671841+07:00",
+      "last_updated": "2026-12-06T05:52:34.557789+07:00",
       "status": "success",
       "total_normalized": 4091,
       "priority_count": 0
@@ -50,16 +50,16 @@
     "trustpositif_indonesia": {
       "url": "https://raw.githubusercontent.com/alsyundawy/TrustPositif/refs/heads/main/gambling_indonesia_domainonly.txt",
       "total_raw": 1574784,
-      "last_updated": "2026-12-05T20:53:20.919087+07:00",
+      "last_updated": "2026-12-06T05:52:34.687250+07:00",
       "status": "success",
       "total_normalized": 1520491,
       "priority_count": 0
     }
   },
-  "existing_count": 2174420,
-  "new_count": 2182320,
-  "newly_added_count": 10165,
-  "removed_count": 2265,
-  "total_count": 2182320,
+  "existing_count": 2182320,
+  "new_count": 2182547,
+  "newly_added_count": 411,
+  "removed_count": 184,
+  "total_count": 2182547,
   "priority_count": 0
 }
