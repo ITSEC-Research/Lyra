@@ -2,39 +2,39 @@
   "category": "ads",
   "name": "Ads",
   "description": "Advertising and tracking domains blocklist",
-  "last_updated": "2026-12-09T09:13:59.739116+07:00",
+  "last_updated": "2026-12-10T01:35:24.734638+07:00",
   "output_file": "ads.txt",
   "total_sources": 13,
   "successful_sources": 13,
   "sources": {
     "adguard_dns_filter": {
       "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
-      "total_raw": 203971,
-      "last_updated": "2026-12-09T09:13:37.634691+07:00",
+      "total_raw": 204271,
+      "last_updated": "2026-12-10T01:34:56.380601+07:00",
       "status": "success",
-      "total_normalized": 66488,
+      "total_normalized": 66742,
       "priority_count": 0
     },
     "awavenue_ads_rule": {
       "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
       "total_raw": 995,
-      "last_updated": "2026-12-09T09:13:37.800067+07:00",
+      "last_updated": "2026-12-10T01:34:56.470750+07:00",
       "status": "success",
       "total_normalized": 58,
       "priority_count": 0
     },
     "yoyo_adservers": {
       "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=1&mimetype=plaintext",
-      "total_raw": 3599,
-      "last_updated": "2026-12-09T09:13:37.965657+07:00",
+      "total_raw": 3600,
+      "last_updated": "2026-12-10T01:34:56.590099+07:00",
       "status": "success",
-      "total_normalized": 2251,
+      "total_normalized": 2252,
       "priority_count": 0
     },
     "1hosts_lite": {
       "url": "https://cdn.jsdelivr.net/gh/badmojr/1Hosts@master/Lite/adblock.txt",
       "total_raw": 102275,
-      "last_updated": "2026-12-09T09:13:38.879504+07:00",
+      "last_updated": "2026-12-10T01:34:57.589621+07:00",
       "status": "success",
       "total_normalized": 60533,
       "priority_count": 0
@@ -42,80 +42,80 @@
     "someonewhocares_hosts": {
       "url": "https://someonewhocares.org/hosts/zero/hosts",
       "total_raw": 13443,
-      "last_updated": "2026-12-09T09:13:39.361765+07:00",
+      "last_updated": "2026-12-10T01:34:57.860612+07:00",
       "status": "success",
       "total_normalized": 3997,
       "priority_count": 0
     },
     "hagezi_multi": {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt",
-      "total_raw": 171693,
-      "last_updated": "2026-12-09T09:13:39.613320+07:00",
+      "total_raw": 172589,
+      "last_updated": "2026-12-10T01:34:58.410403+07:00",
       "status": "success",
-      "total_normalized": 97473,
+      "total_normalized": 97881,
       "priority_count": 0
     },
     "hagezi_pro": {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt",
-      "total_raw": 231095,
-      "last_updated": "2026-12-09T09:13:39.724468+07:00",
+      "total_raw": 233322,
+      "last_updated": "2026-12-10T01:34:58.548633+07:00",
       "status": "success",
-      "total_normalized": 129811,
+      "total_normalized": 132023,
       "priority_count": 0
     },
     "hagezi_pro_plus": {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.plus.txt",
-      "total_raw": 246044,
-      "last_updated": "2026-12-09T09:13:39.874029+07:00",
+      "total_raw": 248159,
+      "last_updated": "2026-12-10T01:34:58.684363+07:00",
       "status": "success",
-      "total_normalized": 143799,
+      "total_normalized": 146015,
       "priority_count": 0
     },
     "hagezi_ultimate": {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt",
-      "total_raw": 272148,
-      "last_updated": "2026-12-09T09:13:40.001332+07:00",
+      "total_raw": 274199,
+      "last_updated": "2026-12-10T01:34:58.757290+07:00",
       "status": "success",
-      "total_normalized": 151307,
+      "total_normalized": 153521,
       "priority_count": 0
     },
     "oisd_small": {
       "url": "https://small.oisd.nl/",
-      "total_raw": 65331,
-      "last_updated": "2026-12-09T09:13:40.167040+07:00",
+      "total_raw": 65621,
+      "last_updated": "2026-12-10T01:34:58.832678+07:00",
       "status": "success",
-      "total_normalized": 44812,
+      "total_normalized": 45095,
       "priority_count": 0
     },
     "oisd_big": {
       "url": "https://big.oisd.nl/",
-      "total_raw": 217469,
-      "last_updated": "2026-12-09T09:13:41.410867+07:00",
+      "total_raw": 219201,
+      "last_updated": "2026-12-10T01:35:00.343735+07:00",
       "status": "success",
-      "total_normalized": 156367,
+      "total_normalized": 158043,
       "priority_count": 0
     },
     "stevenblack_hosts": {
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-      "total_raw": 87438,
-      "last_updated": "2026-12-09T09:13:42.805224+07:00",
+      "total_raw": 94509,
+      "last_updated": "2026-12-10T01:35:02.055222+07:00",
       "status": "success",
-      "total_normalized": 24588,
+      "total_normalized": 27893,
       "priority_count": 0
     },
     "abpindo_aghome": {
       "url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/aghome.txt",
       "total_raw": 149,
-      "last_updated": "2026-12-09T09:13:42.926220+07:00",
+      "last_updated": "2026-12-10T01:35:02.097092+07:00",
       "status": "success",
       "total_normalized": 100,
       "priority_count": 0
     }
   },
-  "existing_count": 272989,
-  "new_count": 274557,
-  "newly_added_count": 2313,
-  "removed_count": 745,
-  "total_count": 274557,
+  "existing_count": 274557,
+  "new_count": 275213,
+  "newly_added_count": 2454,
+  "removed_count": 1798,
+  "total_count": 275213,
   "priority_count": 0
 }
