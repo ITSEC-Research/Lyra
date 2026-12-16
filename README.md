@@ -4,9 +4,9 @@ From scattered stars to a unified galaxy, collects and harmonizes blocklists fro
 
 ## 📊 Overview Statistics
 
-- **Last Updated**: 2026-12-16 07:51:27 WIB
+- **Last Updated**: 2026-12-16 22:44:00 WIB
 - **Total Categories**: 5
-- **Total Domains**: 5,891,068
+- **Total Domains**: 5,894,462
 - **Total Sources**: 36
 - **Active Sources**: 33
 
@@ -14,11 +14,11 @@ From scattered stars to a unified galaxy, collects and harmonizes blocklists fro
 
 | Category | Domains | Sources | Status | File |
 |----------|---------|---------|--------|------|
-| Gambling | 2,207,947 | 6/6 | ✅ Active | [`gambling.txt`](blocklist/gambling.txt) |
-| Suspicious | 333,902 | 7/7 | ✅ Active | [`suspicious.txt`](blocklist/suspicious.txt) |
+| Gambling | 2,211,551 | 6/6 | ✅ Active | [`gambling.txt`](blocklist/gambling.txt) |
+| Suspicious | 334,369 | 7/7 | ✅ Active | [`suspicious.txt`](blocklist/suspicious.txt) |
 | Malicious | 2,110,438 | 3/6 | ✅ Active | [`malicious.txt`](blocklist/malicious.txt) |
-| Adult | 963,601 | 4/4 | ✅ Active | [`adult.txt`](blocklist/adult.txt) |
-| Ads | 275,180 | 13/13 | ✅ Active | [`ads.txt`](blocklist/ads.txt) |
+| Adult | 963,255 | 4/4 | ✅ Active | [`adult.txt`](blocklist/adult.txt) |
+| Ads | 274,849 | 13/13 | ✅ Active | [`ads.txt`](blocklist/ads.txt) |
 
 
 ## 📚 Sources
@@ -27,5 +27,5 @@ From scattered stars to a unified galaxy, collects and harmonizes blocklists fro
 
 ---
 
-*Last updated: 2026-12-16 07:51:27 WIB*
+*Last updated: 2026-12-16 22:44:00 WIB*
 *Generated automatically by Lyra - Mapping the universe of threats*
