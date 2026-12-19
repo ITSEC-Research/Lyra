@@ -2,48 +2,48 @@
   "category": "adult",
   "name": "Adult",
   "description": "Adult and pornographic content domains",
-  "last_updated": "2026-12-19T03:53:46.821160+07:00",
+  "last_updated": "2026-12-19T17:25:00.070876+07:00",
   "output_file": "adult.txt",
   "total_sources": 4,
   "successful_sources": 4,
   "sources": {
     "hagezi_nsfw": {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw-onlydomains.txt",
-      "total_raw": 100867,
-      "last_updated": "2026-12-19T03:53:18.676512+07:00",
+      "total_raw": 101316,
+      "last_updated": "2026-12-19T17:24:21.641064+07:00",
       "status": "success",
-      "total_normalized": 98137,
+      "total_normalized": 98513,
       "priority_count": 0
     },
     "stevenblack_porn_only": {
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts",
       "total_raw": 76917,
-      "last_updated": "2026-12-19T03:53:18.938505+07:00",
+      "last_updated": "2026-12-19T17:24:21.775388+07:00",
       "status": "success",
       "total_normalized": 41936,
       "priority_count": 0
     },
     "firebog_prigent_adult": {
       "url": "https://v.firebog.net/hosts/Prigent-Adult.txt",
-      "total_raw": 4592059,
-      "last_updated": "2026-12-19T03:53:18.969874+07:00",
+      "total_raw": 4592071,
+      "last_updated": "2026-12-19T17:24:21.898092+07:00",
       "status": "success",
-      "total_normalized": 613924,
+      "total_normalized": 613933,
       "priority_count": 0
     },
     "blocklistproject_porn": {
       "url": "https://blocklistproject.github.io/Lists/porn.txt",
       "total_raw": 953406,
-      "last_updated": "2026-12-19T03:53:19.842889+07:00",
+      "last_updated": "2026-12-19T17:24:22.965758+07:00",
       "status": "success",
       "total_normalized": 634033,
       "priority_count": 0
     }
   },
   "existing_count": 962447,
-  "new_count": 962447,
-  "newly_added_count": 0,
-  "removed_count": 0,
-  "total_count": 962447,
+  "new_count": 962850,
+  "newly_added_count": 1113,
+  "removed_count": 710,
+  "total_count": 962850,
   "priority_count": 0
 }
