@@ -2,31 +2,31 @@
   "category": "suspicious",
   "name": "Suspicious",
   "description": "Suspicious or potentially unwanted domains (phishing, scam, questionable reputation)",
-  "last_updated": "2026-12-22T06:20:27.875940+07:00",
+  "last_updated": "2026-12-22T19:14:44.638801+07:00",
   "output_file": "suspicious.txt",
   "total_sources": 7,
   "successful_sources": 7,
   "sources": {
     "hagezi_fake": {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/fake-onlydomains.txt",
-      "total_raw": 9684,
-      "last_updated": "2026-12-22T06:20:11.937534+07:00",
+      "total_raw": 9702,
+      "last_updated": "2026-12-22T19:14:29.762317+07:00",
       "status": "success",
-      "total_normalized": 9297,
+      "total_normalized": 9316,
       "priority_count": 0
     },
     "oisd_big": {
       "url": "https://big.oisd.nl/",
-      "total_raw": 217053,
-      "last_updated": "2026-12-22T06:20:12.038029+07:00",
+      "total_raw": 217282,
+      "last_updated": "2026-12-22T19:14:29.854174+07:00",
       "status": "success",
-      "total_normalized": 156991,
+      "total_normalized": 157157,
       "priority_count": 0
     },
     "blocklistproject_fraud": {
       "url": "https://blocklistproject.github.io/Lists/fraud.txt",
       "total_raw": 285204,
-      "last_updated": "2026-12-22T06:20:13.925036+07:00",
+      "last_updated": "2026-12-22T19:14:32.321224+07:00",
       "status": "success",
       "total_normalized": 139255,
       "priority_count": 0
@@ -34,40 +34,40 @@
     "openphish_feed": {
       "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
       "total_raw": 300,
-      "last_updated": "2026-12-22T06:20:14.089516+07:00",
+      "last_updated": "2026-12-22T19:14:32.528421+07:00",
       "status": "success",
-      "total_normalized": 32,
+      "total_normalized": 24,
       "priority_count": 0
     },
     "cert_pl_domains": {
       "url": "https://hole.cert.pl/domains/v2/domains.txt",
-      "total_raw": 130983,
-      "last_updated": "2026-12-22T06:20:14.108397+07:00",
+      "total_raw": 130966,
+      "last_updated": "2026-12-22T19:14:32.564420+07:00",
       "status": "success",
-      "total_normalized": 92112,
+      "total_normalized": 92114,
       "priority_count": 0
     },
     "spam404_main": {
       "url": "https://raw.githubusercontent.com/Spam404/lists/refs/heads/master/main-blacklist.txt",
       "total_raw": 8140,
-      "last_updated": "2026-12-22T06:20:15.764646+07:00",
+      "last_updated": "2026-12-22T19:14:34.263552+07:00",
       "status": "success",
       "total_normalized": 7442,
       "priority_count": 0
     },
     "malware_filter_phishing": {
       "url": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-hosts.txt",
-      "total_raw": 15507,
-      "last_updated": "2026-12-22T06:20:15.883428+07:00",
+      "total_raw": 15422,
+      "last_updated": "2026-12-22T19:14:34.436984+07:00",
       "status": "success",
-      "total_normalized": 3076,
+      "total_normalized": 3052,
       "priority_count": 0
     }
   },
-  "existing_count": 336536,
-  "new_count": 336819,
-  "newly_added_count": 495,
-  "removed_count": 212,
-  "total_count": 336819,
+  "existing_count": 336819,
+  "new_count": 337184,
+  "newly_added_count": 414,
+  "removed_count": 49,
+  "total_count": 337184,
   "priority_count": 0
 }
