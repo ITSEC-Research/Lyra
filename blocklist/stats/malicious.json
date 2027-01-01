@@ -2,7 +2,7 @@
   "category": "malicious",
   "name": "Malicious",
   "description": "Malware, botnets, ransomware and C2 command-and-control domains",
-  "last_updated": "2027-01-01T05:23:28.933285+07:00",
+  "last_updated": "2027-01-01T20:17:20.975772+07:00",
   "output_file": "malicious.txt",
   "total_sources": 6,
   "successful_sources": 3,
@@ -10,7 +10,7 @@
     "blocklistproject_malware": {
       "url": "https://blocklistproject.github.io/Lists/malware.txt",
       "total_raw": 2656406,
-      "last_updated": "2027-01-01T05:23:02.715359+07:00",
+      "last_updated": "2027-01-01T20:16:58.095249+07:00",
       "status": "success",
       "total_normalized": 2109295,
       "priority_count": 0
@@ -18,7 +18,7 @@
     "blocklistproject_ransomware": {
       "url": "https://blocklistproject.github.io/Lists/ransomware.txt",
       "total_raw": 1917,
-      "last_updated": "2027-01-01T05:23:03.595976+07:00",
+      "last_updated": "2027-01-01T20:16:58.621171+07:00",
       "status": "success",
       "total_normalized": 235,
       "priority_count": 0
@@ -26,7 +26,7 @@
     "blocklistproject_crypto": {
       "url": "https://blocklistproject.github.io/Lists/crypto.txt",
       "total_raw": 1278,
-      "last_updated": "2027-01-01T05:23:03.715103+07:00",
+      "last_updated": "2027-01-01T20:16:58.660581+07:00",
       "status": "success",
       "total_normalized": 1245,
       "priority_count": 0
@@ -34,19 +34,19 @@
     "urlhaus_abuse_ch": {
       "url": "https://urlhaus.abuse.ch/downloads/hostfile/",
       "total_raw": 0,
-      "last_updated": "2027-01-01T05:23:03.821045+07:00",
+      "last_updated": "2027-01-01T20:16:58.698812+07:00",
       "status": "error"
     },
     "threatfox_abuse_ch": {
       "url": "https://threatfox.abuse.ch/downloads/hostfile/",
       "total_raw": 0,
-      "last_updated": "2027-01-01T05:23:03.851165+07:00",
+      "last_updated": "2027-01-01T20:16:58.773424+07:00",
       "status": "error"
     },
     "hagezi_tif": {
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/tif.txt",
       "total_raw": 0,
-      "last_updated": "2027-01-01T05:23:03.917980+07:00",
+      "last_updated": "2027-01-01T20:16:58.838910+07:00",
       "status": "error"
     }
   },
